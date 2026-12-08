@@ -46,7 +46,7 @@ a{color:inherit}
 .kick{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;color:var(--deep);
   border:1px solid var(--rule);background:var(--card);padding:8px 15px}
 .kick::before{content:"";width:7px;height:7px;background:var(--brass);display:inline-block}
-h1{font-size:clamp(31px,4.2vw,54px);margin-block:26px 22px;max-width:15ch}
+h1{font-size:clamp(27px,4.2vw,54px);margin-block:26px 22px;max-width:17ch}
 h1 em{font-style:normal;color:var(--deep);position:relative}
 h1 em::after{content:"";position:absolute;inset-inline:0;bottom:.06em;height:.32em;background:rgba(180,128,60,.22);z-index:-1}
 .lede{font-size:clamp(17px,1.5vw,19.5px);color:#2E2E27;max-width:46ch}
@@ -57,7 +57,7 @@ h1 em::after{content:"";position:absolute;inset-inline:0;bottom:.06em;height:.32
 .btn--line{color:var(--deep);background:transparent}
 
 /* dossier card */
-.dossier{grid-column:9/13;background:var(--card);border:1px solid var(--rule);padding:26px 24px;position:relative}
+.dossier{grid-column:9/13;align-self:start;background:var(--card);border:1px solid var(--rule);padding:26px 24px;position:relative}
 .dossier::before{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:3px;background:var(--brass)}
 .dossier h2{font-size:15px;color:var(--mute);font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:500;margin-block-end:14px}
 .row{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding-block:13px;border-block-start:1px solid var(--rule)}
@@ -149,7 +149,10 @@ h1 em::after{content:"";position:absolute;inset-inline:0;bottom:.06em;height:.32
 }
 @media (max-width:430px){
   .wrap{padding-inline:18px}
-  .brand__n{font-size:16px;white-space:normal}
+  .brand__n{font-size:15.5px;white-space:nowrap}
+  .brand__mark{width:38px;height:38px;flex:0 0 38px;font-size:17px}
+  .tel{padding:10px 11px;font-size:13px;gap:6px}
+  .tel__lbl{display:none}
   .hero__act .btn{width:100%}
   .chip{padding:9px 14px;font-size:14px}
 }
@@ -168,7 +171,7 @@ h1 em::after{content:"";position:absolute;inset-inline:0;bottom:.06em;height:.32
         <span class="brand__s">طب أسنان مجهري · التجمع الخامس</span>
       </span>
     </a>
-    <a class="tel" href="tel:+201033002444">اتصل بنا <span class="num">+201033002444</span></a>
+    <a class="tel" href="tel:+201033002444"><span class="tel__lbl">اتصل بنا</span> <span class="num">+201033002444</span></a>
   </div>
 </header>
 
